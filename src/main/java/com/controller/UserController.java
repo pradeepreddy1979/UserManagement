@@ -1,6 +1,12 @@
 package com.controller;
 
-import com.entity.DTO.*;
+import com.entity.DTO.RegisterFormDTO;
+import com.entity.DTO.LoginFormDTO;
+import com.entity.DTO.UserDTO;
+import com.entity.DTO.QuoteApiResponseDTO;
+import com.entity.DTO.ResetPwdFormDTO;
+
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

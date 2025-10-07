@@ -16,7 +16,7 @@
     <font style="color: green;">
         <p th:text="${smsg}"></p>
     </font>
-    <h2>Creae An Account Here!</h2>
+    <h2>Create An Account Here!</h2>
     <form th:action="@{/register}" th:object="${registerForm}" method="post" >
         <table>
             <tr>
@@ -41,8 +41,9 @@
                 <td>Select Country :</td>
                 <td>
                     <label>
-                        <select th:field="${countryId}">
+                        <select th:field="*{countryId}">
                             <option value="">-Select-</option>
+                            <option th:each="country : ${countries}" th:value="${country.key}" th:text="${country.value}"></option>
                         </select>
                     </label>
                 </td>
